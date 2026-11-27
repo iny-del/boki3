@@ -1,0 +1,30 @@
+{
+ "name": "簿記3級 トレーニング",
+ "short_name": "簿記3級",
+ "description": "日商簿記3級の仕訳・第2問・第3問・模擬試験の練習アプリ",
+ "lang": "ja",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f6f3ec",
+ "theme_color": "#1f5f5b",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
